@@ -4,6 +4,12 @@
 
 ###
 
+<div align="center">
+  <img height="100" src="https://raw.githubusercontent.com/PreBeamu/PreBeamu/refs/heads/main/Star_Icon.png"  />
+</div>
+
+###
+
 <h1 align="center">Hi, I'm Beam(u)!</h1>
 
 ###
@@ -29,10 +35,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
 </div>
-
-###
-
-<img src="https://thumbs.dreamstime.com/b/children-s-illustration-night-sky-moon-stars-fairytale-background-white-crescent-yellow-varying-sizes-stylized-442124585.jpg" alt="Star" />
 
 ###
 
