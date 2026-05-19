@@ -32,7 +32,7 @@
 
 ###
 
-<img src="https://raw.githubusercontent.com/maurodesouzad/maurodesouzad/snake-output/snake.svg" alt="Snake animation" />
+<img src="https://thumbs.dreamstime.com/b/children-s-illustration-night-sky-moon-stars-fairytale-background-white-crescent-yellow-varying-sizes-stylized-442124585.jpg" alt="Star" />
 
 ###
 
